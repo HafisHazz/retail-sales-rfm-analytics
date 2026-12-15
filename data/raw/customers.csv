@@ -1,0 +1,241 @@
+customer_id,customer_name,region,channel_preferred,signup_date
+CUST-0001,Omar Al-Mansoor,Sharjah,Mobile App,2025-02-27
+CUST-0002,Zara Aziz,Abu Dhabi,Web Store,2025-06-01
+CUST-0003,Yousef Al-Mansoor,Abu Dhabi,Mobile App,2025-03-01
+CUST-0004,Amina Malik,Abu Dhabi,B2B Direct,2025-02-26
+CUST-0005,Salma Al-Mazrouei,Abu Dhabi,Web Store,2025-07-14
+CUST-0006,Khalid Aziz,Dubai,Retail POS,2025-02-09
+CUST-0007,Noor Farooq,Abu Dhabi,B2B Direct,2025-01-25
+CUST-0008,Sami Farooq,Dubai,Web Store,2025-07-06
+CUST-0009,Salma Malik,Abu Dhabi,B2B Direct,2025-01-21
+CUST-0010,Rashed Haddad,Dubai,Retail POS,2025-05-28
+CUST-0011,Noor Aziz,Abu Dhabi,Mobile App,2025-07-17
+CUST-0012,Rashed Al-Hashemi,Riyadh,Web Store,2025-04-08
+CUST-0013,Mariam Khoury,Sharjah,Retail POS,2025-02-11
+CUST-0014,Sami Farooq,Abu Dhabi,Retail POS,2025-06-29
+CUST-0015,Layla Al-Mazrouei,Sharjah,Mobile App,2025-02-11
+CUST-0016,Salma Al-Suwaidi,Abu Dhabi,Mobile App,2025-06-25
+CUST-0017,Huda Al-Mansoor,Abu Dhabi,Web Store,2025-07-26
+CUST-0018,Huda Al-Suwaidi,Abu Dhabi,Mobile App,2025-08-22
+CUST-0019,Huda Siddiqui,Sharjah,B2B Direct,2025-08-15
+CUST-0020,Salma Rahman,Abu Dhabi,Mobile App,2025-07-10
+CUST-0021,Mariam Aziz,Dubai,B2B Direct,2025-04-03
+CUST-0022,Faisal Rahman,Dubai,Web Store,2025-07-13
+CUST-0023,Tariq Al-Hashemi,Abu Dhabi,Mobile App,2025-07-22
+CUST-0024,Yousef Al-Mazrouei,Abu Dhabi,B2B Direct,2025-06-02
+CUST-0025,Salma Malik,Abu Dhabi,Web Store,2025-06-24
+CUST-0026,Omar Haddad,Riyadh,Retail POS,2025-07-16
+CUST-0027,Huda Al-Hashemi,Dubai,Mobile App,2025-04-27
+CUST-0028,Amina Aziz,Riyadh,Retail POS,2025-05-09
+CUST-0029,Khalid Malik,Doha,Retail POS,2025-08-04
+CUST-0030,Noor Rahman,Dubai,Mobile App,2025-05-19
+CUST-0031,Amina Al-Mazrouei,Dubai,Web Store,2025-01-29
+CUST-0032,Sami Al-Nuaimi,Abu Dhabi,Mobile App,2025-08-13
+CUST-0033,Layla Al-Hashemi,Sharjah,Web Store,2025-07-14
+CUST-0034,Zara Rahman,Sharjah,Mobile App,2025-03-09
+CUST-0035,Yousef Siddiqui,Doha,Mobile App,2025-07-02
+CUST-0036,Rashed Al-Suwaidi,Doha,Retail POS,2025-04-23
+CUST-0037,Salma Al-Hashemi,Abu Dhabi,Web Store,2025-03-28
+CUST-0038,Amina Al-Mazrouei,Dubai,Mobile App,2025-01-02
+CUST-0039,Layla Aziz,Sharjah,Mobile App,2025-01-18
+CUST-0040,Tariq Farooq,Abu Dhabi,Mobile App,2025-03-13
+CUST-0041,Nadia Siddiqui,Dubai,B2B Direct,2025-03-04
+CUST-0042,Nadia Al-Suwaidi,Abu Dhabi,Web Store,2025-06-18
+CUST-0043,Yousef Farooq,Dubai,B2B Direct,2025-08-10
+CUST-0044,Tariq Haddad,Sharjah,Web Store,2025-01-16
+CUST-0045,Reem Aziz,Dubai,Web Store,2025-03-05
+CUST-0046,Noor Siddiqui,Dubai,Mobile App,2025-04-19
+CUST-0047,Khalid Al-Nuaimi,Dubai,Web Store,2025-04-24
+CUST-0048,Omar Al-Mansoor,Sharjah,Web Store,2025-01-24
+CUST-0049,Faisal Rahman,Dubai,B2B Direct,2025-02-24
+CUST-0050,Reem Al-Mansoor,Abu Dhabi,Web Store,2025-04-10
+CUST-0051,Mariam Khoury,Dubai,B2B Direct,2025-02-09
+CUST-0052,Noor Al-Nuaimi,Abu Dhabi,Web Store,2025-05-29
+CUST-0053,Tariq Aziz,Dubai,Web Store,2025-05-30
+CUST-0054,Nadia Malik,Doha,Mobile App,2025-01-15
+CUST-0055,Layla Rahman,Abu Dhabi,Web Store,2025-06-22
+CUST-0056,Faisal Al-Suwaidi,Abu Dhabi,Mobile App,2025-05-29
+CUST-0057,Tariq Al-Mazrouei,Abu Dhabi,Retail POS,2025-08-28
+CUST-0058,Mariam Siddiqui,Sharjah,Retail POS,2025-03-03
+CUST-0059,Mariam Al-Suwaidi,Abu Dhabi,Retail POS,2025-04-28
+CUST-0060,Huda Al-Hashemi,Abu Dhabi,Web Store,2025-01-19
+CUST-0061,Noor Malik,Abu Dhabi,Retail POS,2025-08-14
+CUST-0062,Layla Siddiqui,Dubai,Mobile App,2025-04-23
+CUST-0063,Rashed Al-Mazrouei,Doha,Web Store,2025-06-20
+CUST-0064,Rashed Haddad,Abu Dhabi,Mobile App,2025-03-09
+CUST-0065,Omar Al-Hashemi,Sharjah,Mobile App,2025-03-11
+CUST-0066,Rashed Al-Mazrouei,Abu Dhabi,Retail POS,2025-02-22
+CUST-0067,Mariam Malik,Dubai,Web Store,2025-01-24
+CUST-0068,Yousef Al-Nuaimi,Abu Dhabi,Retail POS,2025-07-17
+CUST-0069,Zara Haddad,Doha,Mobile App,2025-07-09
+CUST-0070,Salma Malik,Sharjah,Web Store,2025-01-29
+CUST-0071,Layla Aziz,Doha,Web Store,2025-08-02
+CUST-0072,Sami Al-Mazrouei,Dubai,B2B Direct,2025-02-02
+CUST-0073,Tariq Al-Nuaimi,Dubai,Web Store,2025-08-19
+CUST-0074,Sami Siddiqui,Sharjah,Web Store,2025-04-01
+CUST-0075,Yousef Al-Mazrouei,Sharjah,Mobile App,2025-08-10
+CUST-0076,Khalid Rahman,Riyadh,Web Store,2025-02-15
+CUST-0077,Huda Al-Suwaidi,Riyadh,Mobile App,2025-03-10
+CUST-0078,Khalid Aziz,Abu Dhabi,Web Store,2025-08-08
+CUST-0079,Nadia Siddiqui,Abu Dhabi,B2B Direct,2025-03-31
+CUST-0080,Rashed Siddiqui,Abu Dhabi,Mobile App,2025-04-13
+CUST-0081,Huda Al-Nuaimi,Riyadh,Retail POS,2025-03-31
+CUST-0082,Reem Haddad,Doha,Retail POS,2025-08-29
+CUST-0083,Amina Al-Hashemi,Riyadh,Retail POS,2025-02-15
+CUST-0084,Mariam Al-Mansoor,Abu Dhabi,B2B Direct,2025-03-30
+CUST-0085,Huda Al-Suwaidi,Dubai,Web Store,2025-04-09
+CUST-0086,Noor Al-Nuaimi,Abu Dhabi,B2B Direct,2025-01-01
+CUST-0087,Noor Farooq,Dubai,Retail POS,2025-06-09
+CUST-0088,Huda Haddad,Riyadh,Retail POS,2025-05-10
+CUST-0089,Rashed Haddad,Dubai,B2B Direct,2025-06-28
+CUST-0090,Rashed Malik,Abu Dhabi,B2B Direct,2025-06-20
+CUST-0091,Reem Haddad,Sharjah,Mobile App,2025-06-07
+CUST-0092,Rashed Al-Suwaidi,Dubai,Web Store,2025-03-19
+CUST-0093,Rashed Siddiqui,Dubai,Retail POS,2025-04-30
+CUST-0094,Salma Khoury,Sharjah,B2B Direct,2025-07-23
+CUST-0095,Khalid Haddad,Abu Dhabi,Retail POS,2025-01-24
+CUST-0096,Faisal Haddad,Dubai,Mobile App,2025-02-07
+CUST-0097,Amina Al-Mansoor,Abu Dhabi,B2B Direct,2025-06-06
+CUST-0098,Layla Khoury,Dubai,Mobile App,2025-07-03
+CUST-0099,Reem Khoury,Dubai,Mobile App,2025-06-17
+CUST-0100,Amina Al-Hashemi,Riyadh,Mobile App,2025-02-15
+CUST-0101,Salma Al-Mansoor,Dubai,Web Store,2025-04-27
+CUST-0102,Zara Khoury,Sharjah,Retail POS,2025-07-13
+CUST-0103,Salma Al-Mazrouei,Riyadh,B2B Direct,2025-08-01
+CUST-0104,Salma Rahman,Sharjah,B2B Direct,2025-04-26
+CUST-0105,Mariam Siddiqui,Riyadh,Retail POS,2025-07-16
+CUST-0106,Nadia Haddad,Abu Dhabi,B2B Direct,2025-01-20
+CUST-0107,Rashed Siddiqui,Abu Dhabi,Retail POS,2025-08-17
+CUST-0108,Layla Rahman,Abu Dhabi,B2B Direct,2025-06-27
+CUST-0109,Zara Aziz,Abu Dhabi,B2B Direct,2025-04-15
+CUST-0110,Huda Malik,Dubai,Web Store,2025-02-22
+CUST-0111,Yousef Al-Suwaidi,Doha,Web Store,2025-08-08
+CUST-0112,Reem Khoury,Abu Dhabi,Retail POS,2025-03-18
+CUST-0113,Reem Al-Suwaidi,Dubai,Mobile App,2025-05-05
+CUST-0114,Faisal Al-Nuaimi,Dubai,Web Store,2025-04-10
+CUST-0115,Huda Haddad,Sharjah,B2B Direct,2025-07-05
+CUST-0116,Khalid Khoury,Doha,Web Store,2025-08-21
+CUST-0117,Reem Al-Mazrouei,Dubai,Web Store,2025-01-22
+CUST-0118,Yousef Rahman,Riyadh,Mobile App,2025-01-13
+CUST-0119,Mariam Al-Suwaidi,Dubai,B2B Direct,2025-03-25
+CUST-0120,Huda Al-Suwaidi,Abu Dhabi,B2B Direct,2025-03-06
+CUST-0121,Layla Khoury,Abu Dhabi,Web Store,2025-03-31
+CUST-0122,Faisal Haddad,Abu Dhabi,Web Store,2025-07-13
+CUST-0123,Amina Siddiqui,Abu Dhabi,Web Store,2025-06-09
+CUST-0124,Zara Siddiqui,Abu Dhabi,Web Store,2025-05-25
+CUST-0125,Noor Khoury,Sharjah,Retail POS,2025-02-12
+CUST-0126,Omar Rahman,Doha,Web Store,2025-05-29
+CUST-0127,Amina Al-Nuaimi,Dubai,B2B Direct,2025-04-12
+CUST-0128,Noor Al-Hashemi,Dubai,Mobile App,2025-01-27
+CUST-0129,Rashed Haddad,Dubai,Web Store,2025-07-23
+CUST-0130,Tariq Farooq,Dubai,Retail POS,2025-01-18
+CUST-0131,Huda Al-Mansoor,Riyadh,B2B Direct,2025-01-28
+CUST-0132,Yousef Farooq,Sharjah,B2B Direct,2025-07-01
+CUST-0133,Zara Al-Suwaidi,Abu Dhabi,Retail POS,2025-06-07
+CUST-0134,Nadia Khoury,Dubai,Retail POS,2025-03-24
+CUST-0135,Faisal Al-Hashemi,Abu Dhabi,B2B Direct,2025-03-04
+CUST-0136,Salma Al-Mazrouei,Dubai,B2B Direct,2025-03-28
+CUST-0137,Amina Khoury,Riyadh,Mobile App,2025-05-05
+CUST-0138,Noor Farooq,Riyadh,Retail POS,2025-03-13
+CUST-0139,Mariam Malik,Abu Dhabi,Mobile App,2025-01-22
+CUST-0140,Faisal Aziz,Dubai,Mobile App,2025-06-26
+CUST-0141,Nadia Haddad,Sharjah,B2B Direct,2025-07-22
+CUST-0142,Amina Al-Hashemi,Dubai,B2B Direct,2025-06-27
+CUST-0143,Faisal Al-Nuaimi,Sharjah,Retail POS,2025-05-02
+CUST-0144,Sami Al-Suwaidi,Doha,Retail POS,2025-04-01
+CUST-0145,Salma Al-Nuaimi,Dubai,Mobile App,2025-01-31
+CUST-0146,Noor Farooq,Abu Dhabi,Mobile App,2025-02-19
+CUST-0147,Noor Aziz,Dubai,Retail POS,2025-01-26
+CUST-0148,Noor Al-Nuaimi,Abu Dhabi,Mobile App,2025-03-19
+CUST-0149,Amina Aziz,Dubai,Retail POS,2025-01-12
+CUST-0150,Tariq Malik,Dubai,Mobile App,2025-06-13
+CUST-0151,Nadia Al-Hashemi,Riyadh,Retail POS,2025-05-01
+CUST-0152,Nadia Khoury,Dubai,Web Store,2025-03-06
+CUST-0153,Nadia Al-Hashemi,Riyadh,B2B Direct,2025-05-06
+CUST-0154,Layla Al-Mazrouei,Sharjah,Web Store,2025-02-08
+CUST-0155,Zara Al-Mazrouei,Doha,Web Store,2025-03-05
+CUST-0156,Omar Malik,Sharjah,Mobile App,2025-07-18
+CUST-0157,Reem Khoury,Doha,Retail POS,2025-08-09
+CUST-0158,Yousef Al-Nuaimi,Dubai,Web Store,2025-06-06
+CUST-0159,Omar Siddiqui,Sharjah,Retail POS,2025-06-19
+CUST-0160,Layla Rahman,Abu Dhabi,Web Store,2025-02-10
+CUST-0161,Amina Al-Suwaidi,Dubai,B2B Direct,2025-03-16
+CUST-0162,Tariq Siddiqui,Dubai,Retail POS,2025-06-29
+CUST-0163,Salma Al-Hashemi,Sharjah,Retail POS,2025-07-21
+CUST-0164,Noor Al-Suwaidi,Abu Dhabi,Mobile App,2025-06-15
+CUST-0165,Zara Al-Nuaimi,Riyadh,Web Store,2025-01-16
+CUST-0166,Khalid Al-Nuaimi,Dubai,Retail POS,2025-04-23
+CUST-0167,Omar Khoury,Sharjah,B2B Direct,2025-03-11
+CUST-0168,Nadia Khoury,Abu Dhabi,Web Store,2025-08-16
+CUST-0169,Yousef Aziz,Dubai,Retail POS,2025-01-07
+CUST-0170,Layla Siddiqui,Doha,Web Store,2025-07-15
+CUST-0171,Mariam Al-Mazrouei,Abu Dhabi,Mobile App,2025-05-01
+CUST-0172,Salma Al-Nuaimi,Abu Dhabi,B2B Direct,2025-06-12
+CUST-0173,Nadia Al-Hashemi,Dubai,B2B Direct,2025-03-27
+CUST-0174,Huda Haddad,Abu Dhabi,Mobile App,2025-03-26
+CUST-0175,Yousef Aziz,Dubai,B2B Direct,2025-07-28
+CUST-0176,Tariq Khoury,Abu Dhabi,Retail POS,2025-03-24
+CUST-0177,Omar Al-Suwaidi,Riyadh,Web Store,2025-06-18
+CUST-0178,Salma Al-Suwaidi,Abu Dhabi,Retail POS,2025-06-09
+CUST-0179,Nadia Haddad,Dubai,Web Store,2025-02-22
+CUST-0180,Mariam Malik,Abu Dhabi,Retail POS,2025-04-23
+CUST-0181,Nadia Al-Hashemi,Abu Dhabi,Mobile App,2025-07-01
+CUST-0182,Khalid Al-Nuaimi,Dubai,B2B Direct,2025-01-24
+CUST-0183,Faisal Al-Hashemi,Dubai,Web Store,2025-06-15
+CUST-0184,Zara Khoury,Doha,Retail POS,2025-05-11
+CUST-0185,Mariam Al-Suwaidi,Riyadh,B2B Direct,2025-03-04
+CUST-0186,Salma Malik,Abu Dhabi,Mobile App,2025-08-24
+CUST-0187,Zara Al-Hashemi,Abu Dhabi,B2B Direct,2025-03-29
+CUST-0188,Mariam Al-Mansoor,Dubai,Retail POS,2025-08-03
+CUST-0189,Nadia Rahman,Dubai,B2B Direct,2025-03-30
+CUST-0190,Huda Malik,Sharjah,B2B Direct,2025-04-27
+CUST-0191,Huda Siddiqui,Doha,Mobile App,2025-05-27
+CUST-0192,Reem Siddiqui,Riyadh,B2B Direct,2025-01-12
+CUST-0193,Huda Aziz,Dubai,B2B Direct,2025-04-09
+CUST-0194,Zara Khoury,Doha,Mobile App,2025-05-09
+CUST-0195,Huda Al-Hashemi,Riyadh,B2B Direct,2025-01-26
+CUST-0196,Salma Al-Mansoor,Sharjah,B2B Direct,2025-08-11
+CUST-0197,Zara Al-Hashemi,Dubai,Retail POS,2025-03-28
+CUST-0198,Reem Haddad,Abu Dhabi,Retail POS,2025-08-07
+CUST-0199,Reem Farooq,Sharjah,B2B Direct,2025-08-12
+CUST-0200,Tariq Al-Mazrouei,Abu Dhabi,Retail POS,2025-02-28
+CUST-0201,Layla Al-Suwaidi,Doha,Web Store,2025-04-24
+CUST-0202,Khalid Aziz,Dubai,Web Store,2025-01-12
+CUST-0203,Huda Al-Mansoor,Dubai,Retail POS,2025-04-21
+CUST-0204,Zara Siddiqui,Dubai,Mobile App,2025-02-13
+CUST-0205,Khalid Al-Hashemi,Dubai,B2B Direct,2025-06-08
+CUST-0206,Faisal Khoury,Doha,Mobile App,2025-03-01
+CUST-0207,Salma Haddad,Abu Dhabi,Retail POS,2025-06-20
+CUST-0208,Amina Khoury,Doha,Mobile App,2025-01-19
+CUST-0209,Salma Farooq,Doha,Retail POS,2025-06-13
+CUST-0210,Yousef Aziz,Abu Dhabi,Retail POS,2025-02-20
+CUST-0211,Reem Khoury,Abu Dhabi,B2B Direct,2025-05-27
+CUST-0212,Sami Al-Mazrouei,Dubai,Retail POS,2025-01-06
+CUST-0213,Reem Al-Nuaimi,Abu Dhabi,Web Store,2025-08-22
+CUST-0214,Nadia Al-Nuaimi,Riyadh,Mobile App,2025-06-05
+CUST-0215,Sami Siddiqui,Sharjah,Retail POS,2025-06-23
+CUST-0216,Zara Haddad,Abu Dhabi,Web Store,2025-03-21
+CUST-0217,Salma Al-Mansoor,Dubai,Mobile App,2025-01-24
+CUST-0218,Rashed Farooq,Sharjah,Mobile App,2025-02-21
+CUST-0219,Zara Malik,Riyadh,Retail POS,2025-05-16
+CUST-0220,Mariam Rahman,Abu Dhabi,B2B Direct,2025-07-26
+CUST-0221,Rashed Aziz,Riyadh,Web Store,2025-04-30
+CUST-0222,Layla Rahman,Sharjah,Mobile App,2025-08-09
+CUST-0223,Reem Malik,Dubai,B2B Direct,2025-01-04
+CUST-0224,Mariam Malik,Abu Dhabi,Retail POS,2025-06-22
+CUST-0225,Mariam Al-Mazrouei,Dubai,Retail POS,2025-01-28
+CUST-0226,Faisal Khoury,Abu Dhabi,Retail POS,2025-08-23
+CUST-0227,Faisal Haddad,Abu Dhabi,B2B Direct,2025-08-21
+CUST-0228,Rashed Haddad,Dubai,Mobile App,2025-01-12
+CUST-0229,Tariq Al-Nuaimi,Doha,Web Store,2025-01-25
+CUST-0230,Faisal Malik,Abu Dhabi,B2B Direct,2025-04-05
+CUST-0231,Yousef Al-Mazrouei,Sharjah,Mobile App,2025-08-15
+CUST-0232,Yousef Haddad,Abu Dhabi,B2B Direct,2025-06-07
+CUST-0233,Yousef Al-Nuaimi,Abu Dhabi,Retail POS,2025-02-25
+CUST-0234,Salma Khoury,Doha,Retail POS,2025-01-26
+CUST-0235,Sami Malik,Doha,Retail POS,2025-01-16
+CUST-0236,Reem Al-Nuaimi,Abu Dhabi,Web Store,2025-08-06
+CUST-0237,Salma Al-Hashemi,Sharjah,Web Store,2025-01-13
+CUST-0238,Huda Siddiqui,Doha,Mobile App,2025-01-18
+CUST-0239,Noor Al-Mazrouei,Abu Dhabi,Mobile App,2025-03-26
+CUST-0240,Zara Al-Mazrouei,Abu Dhabi,Mobile App,2025-02-03

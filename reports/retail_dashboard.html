@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Retail Sales & RFM Analytics Dashboard</title>
+<style>
+  :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#38bdf8; --emerald:#10b981; --amber:#f59e0b; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  body { background:var(--bg); color:var(--text); padding:2rem; line-height:1.5; }
+  .wrap { max-width:1240px; margin:0 auto; }
+  header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:2rem; flex-wrap:wrap; gap:1rem; }
+  h1 { font-size:1.75rem; font-weight:700; }
+  .sub { color:var(--muted); font-size:0.92rem; }
+  .grid-4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin-bottom:1.5rem; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); gap:1.25rem; margin-bottom:1.5rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; }
+  .kpi-label { color:var(--muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.06em; }
+  .kpi-val { font-size:1.75rem; font-weight:700; margin-top:0.35rem; color:var(--accent); }
+  .kpi-sub { color:var(--emerald); font-size:0.82rem; margin-top:0.2rem; }
+  h2 { font-size:1.05rem; margin-bottom:1rem; font-weight:600; }
+  .bar-row { margin-bottom:0.75rem; }
+  .bar-meta { display:flex; justify-content:space-between; font-size:0.86rem; margin-bottom:0.25rem; }
+  .bar-track { height:10px; background:#1f2937; border-radius:999px; overflow:hidden; }
+  .bar-fill { height:100%; background:linear-gradient(90deg,#38bdf8,#10b981); border-radius:999px; }
+  .trend { display:flex; align-items:flex-end; gap:8px; height:170px; padding-top:1rem; }
+  .trend-col { flex:1; display:flex; flex-direction:column; align-items:center; height:100%; justify-content:flex-end; }
+  .trend-bar { width:100%; max-width:34px; background:linear-gradient(180deg,#38bdf8,#0284c7); border-radius:6px 6px 0 0; }
+  .trend-lbl { font-size:0.68rem; color:var(--muted); margin-top:6px; }
+  table { width:100%; border-collapse:collapse; font-size:0.86rem; }
+  th, td { text-align:left; padding:0.6rem 0.5rem; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-weight:600; font-size:0.78rem; text-transform:uppercase; }
+  .pill { display:inline-block; padding:0.15rem 0.55rem; border-radius:999px; font-size:0.75rem; background:#0f2942; color:#7dd3fc; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Retail Sales &amp; RFM Customer Analytics</h1>
+      <p class="sub">Star Schema Warehouse &bull; SQL CTEs &amp; Window Functions &bull; Cohort &amp; RFM Segmentation</p>
+    </div>
+    <span class="pill">Data Analyst Portfolio &bull; Hafis Mohamed</span>
+  </header>
+  <div class="grid-4" id="kpis"></div>
+  <div class="grid-2">
+    <div class="card"><h2>Monthly Net Revenue Trend</h2><div class="trend" id="trend"></div></div>
+    <div class="card"><h2>Category Revenue Share (Pareto)</h2><div id="cats"></div></div>
+  </div>
+  <div class="grid-2">
+    <div class="card"><h2>RFM Customer Segments</h2><table><thead><tr><th>Segment</th><th>Customers</th><th>Share</th><th>Revenue</th></tr></thead><tbody id="rfm"></tbody></table></div>
+    <div class="card"><h2>Quarterly Cohort Retention (%)</h2><table><thead><tr><th>Cohort</th><th>Size</th><th>Q0</th><th>Q1</th><th>Q2</th><th>Q3</th></tr></thead><tbody id="cohorts"></tbody></table></div>
+  </div>
+</div>
+<script>
+const DATA = {"kpis": {"total_orders": 1604, "active_customers": 239, "total_units": 2594, "total_revenue": 705963.3, "total_profit": 293152.3, "profit_margin_pct": 41.53, "avg_order_value": 440.13}, "monthly": [{"month_label": "2025-01", "orders": 14, "revenue": 7590.45, "profit": 2999.45}, {"month_label": "2025-02", "orders": 19, "revenue": 10295.85, "profit": 4323.85}, {"month_label": "2025-03", "orders": 53, "revenue": 20967.4, "profit": 8725.4}, {"month_label": "2025-04", "orders": 69, "revenue": 25978.05, "profit": 11013.05}, {"month_label": "2025-05", "orders": 103, "revenue": 49237.95, "profit": 20214.95}, {"month_label": "2025-06", "orders": 132, "revenue": 56840.35, "profit": 23372.35}, {"month_label": "2025-07", "orders": 159, "revenue": 70766.95, "profit": 29762.95}, {"month_label": "2025-08", "orders": 201, "revenue": 84907.65, "profit": 35024.65}, {"month_label": "2025-09", "orders": 214, "revenue": 98624.15, "profit": 40929.15}, {"month_label": "2025-10", "orders": 199, "revenue": 79847.05, "profit": 33355.05}, {"month_label": "2025-11", "orders": 201, "revenue": 90909.3, "profit": 37691.3}, {"month_label": "2025-12", "orders": 240, "revenue": 109998.15, "profit": 45740.15}], "categories": [{"category": "Electronics", "orders": 725, "revenue": 329613.35, "profit": 133298.35, "share_pct": 46.69}, {"category": "Home & Office", "orders": 549, "revenue": 297246.9, "profit": 125054.9, "share_pct": 42.11}, {"category": "Kitchen Appliances", "orders": 160, "revenue": 44378.9, "profit": 18734.9, "share_pct": 6.29}, {"category": "Home & Living", "orders": 78, "revenue": 25436.0, "profit": 11436.0, "share_pct": 3.6}, {"category": "Lifestyle", "orders": 92, "revenue": 9288.15, "profit": 4628.15, "share_pct": 1.32}], "regions": [{"region": "Abu Dhabi", "orders": 573, "customers": 81, "revenue": 240994.25}, {"region": "Dubai", "orders": 455, "customers": 71, "revenue": 205208.1}, {"region": "Sharjah", "orders": 261, "customers": 36, "revenue": 118442.95}, {"region": "Doha", "orders": 157, "customers": 26, "revenue": 75737.7}, {"region": "Riyadh", "orders": 158, "customers": 25, "revenue": 65580.3}], "rfm_segments": [{"segment": "Champions", "customers": 54, "customer_pct": 22.6, "revenue": 336635.1, "revenue_pct": 47.7}, {"segment": "Loyal Customers", "customers": 47, "customer_pct": 19.7, "revenue": 158408.75, "revenue_pct": 22.4}, {"segment": "At Risk", "customers": 32, "customer_pct": 13.4, "revenue": 86393.3, "revenue_pct": 12.2}, {"segment": "Need Attention", "customers": 32, "customer_pct": 13.4, "revenue": 51594.0, "revenue_pct": 7.3}, {"segment": "Hibernating", "customers": 56, "customer_pct": 23.4, "revenue": 45168.9, "revenue_pct": 6.4}, {"segment": "Recent / Promising", "customers": 18, "customer_pct": 7.5, "revenue": 27763.25, "revenue_pct": 3.9}], "cohorts": [{"cohort": "2025-Q1", "size": 48, "q0": 100.0, "q1": 85.4, "q2": 66.7, "q3": 79.2}, {"cohort": "2025-Q2", "size": 90, "q0": 100.0, "q1": 77.8, "q2": 75.6, "q3": null}, {"cohort": "2025-Q3", "size": 89, "q0": 100.0, "q1": 87.6, "q2": null, "q3": null}, {"cohort": "2025-Q4", "size": 12, "q0": 100.0, "q1": null, "q2": null, "q3": null}], "top_customers": [{"customer_id": "CUST-0028", "customer_name": "Amina Aziz", "region": "Riyadh", "recency_days": 22, "frequency": 30, "monetary": 13522.7, "r_score": 3, "f_score": 5, "m_score": 5, "segment": "Loyal Customers"}, {"customer_id": "CUST-0018", "customer_name": "Huda Al-Suwaidi", "region": "Abu Dhabi", "recency_days": 5, "frequency": 19, "monetary": 10685.15, "r_score": 5, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0029", "customer_name": "Khalid Malik", "region": "Doha", "recency_days": 0, "frequency": 22, "monetary": 10321.25, "r_score": 5, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0037", "customer_name": "Salma Al-Hashemi", "region": "Abu Dhabi", "recency_days": 4, "frequency": 21, "monetary": 10234.6, "r_score": 5, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0019", "customer_name": "Huda Siddiqui", "region": "Sharjah", "recency_days": 10, "frequency": 24, "monetary": 10059.05, "r_score": 4, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0007", "customer_name": "Noor Farooq", "region": "Abu Dhabi", "recency_days": 0, "frequency": 23, "monetary": 9964.7, "r_score": 5, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0014", "customer_name": "Sami Farooq", "region": "Abu Dhabi", "recency_days": 8, "frequency": 20, "monetary": 9876.65, "r_score": 4, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0041", "customer_name": "Nadia Siddiqui", "region": "Dubai", "recency_days": 3, "frequency": 16, "monetary": 9744.05, "r_score": 5, "f_score": 5, "m_score": 5, "segment": "Champions"}, {"customer_id": "CUST-0024", "customer_name": "Yousef Al-Mazrouei", "region": "Abu Dhabi", "recency_days": 19, "frequency": 23, "monetary": 9497.5, "r_score": 3, "f_score": 5, "m_score": 5, "segment": "Loyal Customers"}, {"customer_id": "CUST-0039", "customer_name": "Layla Aziz", "region": "Sharjah", "recency_days": 8, "frequency": 21, "monetary": 9399.7, "r_score": 4, "f_score": 5, "m_score": 5, "segment": "Champions"}]};
+const k = DATA.kpis;
+document.getElementById("kpis").innerHTML = [
+  ["Net Revenue", "$" + k.total_revenue.toLocaleString(), k.profit_margin_pct + "% Gross Margin"],
+  ["Gross Profit", "$" + k.total_profit.toLocaleString(), k.total_units.toLocaleString() + " Units Sold"],
+  ["Total Orders", k.total_orders.toLocaleString(), k.active_customers + " Active Customers"],
+  ["Avg Order Value", "$" + k.avg_order_value.toLocaleString(), "Multi-Channel Retail"]
+].map(([l,v,s]) => `<div class="card"><div class="kpi-label">${l}</div><div class="kpi-val">${v}</div><div class="kpi-sub">${s}</div></div>`).join("");
+
+const maxRev = Math.max(...DATA.monthly.map(m => m.revenue), 1);
+document.getElementById("trend").innerHTML = DATA.monthly.map(m => {
+  const h = Math.max(10, Math.round((m.revenue / maxRev) * 130));
+  return `<div class="trend-col" title="${m.month_label}: $${m.revenue.toLocaleString()}"><div class="trend-bar" style="height:${h}px"></div><div class="trend-lbl">${m.month_label.slice(5)}</div></div>`;
+}).join("");
+
+document.getElementById("cats").innerHTML = DATA.categories.map(c => `
+  <div class="bar-row">
+    <div class="bar-meta"><span>${c.category}</span><span>$${c.revenue.toLocaleString()} (${c.share_pct}%)</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:${c.share_pct}%"></div></div>
+  </div>`).join("");
+
+document.getElementById("rfm").innerHTML = DATA.rfm_segments.map(s => `
+  <tr><td><strong>${s.segment}</strong></td><td>${s.customers} (${s.customer_pct}%)</td><td>${s.revenue_pct}%</td><td>$${s.revenue.toLocaleString()}</td></tr>`).join("");
+
+const cell = v => v === null ? "-" : `${v}%`;
+document.getElementById("cohorts").innerHTML = DATA.cohorts.map(c => `
+  <tr><td><strong>${c.cohort}</strong></td><td>${c.size}</td><td>${cell(c.q0)}</td><td>${cell(c.q1)}</td><td>${cell(c.q2)}</td><td>${cell(c.q3)}</td></tr>`).join("");
+</script>
+</body>
+</html>

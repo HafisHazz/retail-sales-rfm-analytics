@@ -1,0 +1,13 @@
+product_id,product_name,category,sub_category,unit_cost,list_price
+PRD-101,Smart Fitness Watch Pro,Electronics,Wearables,210.0,349.0
+PRD-102,Noise-Cancelling Headphones,Electronics,Audio,165.0,299.0
+PRD-103,4K USB-C Docking Station,Electronics,Accessories,95.0,179.0
+PRD-104,Ergonomic Mesh Office Chair,Home & Office,Furniture,310.0,549.0
+PRD-105,Standing Desk Converter,Home & Office,Furniture,180.0,329.0
+PRD-106,LED Monitor Light Bar,Home & Office,Lighting,34.0,69.0
+PRD-107,Espresso Bean Grinder,Kitchen Appliances,Coffee,82.0,149.0
+PRD-108,Digital Air Fryer 6L,Kitchen Appliances,Cooking,110.0,199.0
+PRD-109,Insulated Travel Tumbler,Lifestyle,Drinkware,14.0,34.0
+PRD-110,Modular Tech Backpack,Lifestyle,Travel,48.0,95.0
+PRD-111,Organic Cotton Bedding Set,Home & Living,Bedding,65.0,135.0
+PRD-112,Smart Air Purifier HEPA,Home & Living,Appliances,140.0,259.0

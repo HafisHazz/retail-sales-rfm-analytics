@@ -1,0 +1,4 @@
+# Core pipeline runs with Python 3.10+ standard library (sqlite3, csv, json, statistics)
+# Optional packages for notebook exploration & testing:
+pandas>=2.0.0
+pytest>=8.0.0
